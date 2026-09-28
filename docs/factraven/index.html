@@ -17,7 +17,7 @@
 <body>
   <p><a href="../">EggBrain Studio</a></p>
   <h1>Privacy Policy for FactRaven</h1>
-  <p class="meta">Last updated: 2026-09-19</p>
+  <p class="meta">Last updated: 2026-09-28</p>
 
   <h2>Who we are</h2>
   <p>FactRaven (事实乌鸦) is a browser extension by EggBrain Studio. It strips emotional wording from a page you choose and produces a neutral summary.</p>
@@ -28,6 +28,7 @@
   <ul>
     <li>Your model API key, API address, model name, provider, thinking mode, theme, and language.</li>
     <li>Your search API key and the search provider you selected.</li>
+    <li>Your TypeSafe key, if you save one. It is used only for the optional screening described below.</li>
     <li>Analysis history, up to 50 items: page title, URL, scores, and the neutral summary.</li>
     <li>A custom instruction text, if you import one.</li>
   </ul>
@@ -52,16 +53,19 @@
   <h3>Linked sources</h3>
   <p>If you choose to include a link, FactRaven opens that page in a background tab, extracts the article text, sends that text to the same model address used for analysis, then closes the tab.</p>
 
+  <h3>TypeSafe screening (optional)</h3>
+  <p>During evidence gathering only, if you save a TypeSafe key and turn its switch on in Settings, FactRaven sends the claim and one search snippet to <code>https://api.typesafe.ai/v1/systemone</code> so TypeSafe can screen out snippets that do not address the claim. The switch is off by default, and the extension ships with no key, so nothing is sent unless you set this up yourself. If the screen fails, FactRaven falls back to the normal evidence path. Quick scan and deep analysis never call TypeSafe.</p>
+
   <h3>Fonts</h3>
   <p>Opening the side panel loads typefaces from <code>fonts.googleapis.com</code> and <code>fonts.gstatic.com</code>. Google can see your IP address and browser identifier. Google does not receive page text or API keys.</p>
 
   <h2>Sharing</h2>
   <p>We do not sell data. We do not receive your browsing history. We do not send selected text unless you start an analysis of that selection. The support link opens Ko-fi in a new tab; FactRaven does not send your analyses or keys to Ko-fi.</p>
-  <p>The model provider and the search provider you selected receive only what the sections above describe, and only because you asked the extension to call them. Their use of that data is governed by their own policies.</p>
+  <p>The model provider, the search provider you selected, and — if you enable it — TypeSafe receive only what the sections above describe, and only because you asked the extension to call them. Their use of that data is governed by their own policies.</p>
 
   <h2>How long data is kept, and how to delete it</h2>
   <p>Local data stays until you clear history, change Settings, or uninstall the extension. After uninstall, Chrome deletes the extension’s local storage.</p>
-  <p>Text already sent to a model or search provider is kept by that provider under its own policy. We cannot delete it for you.</p>
+  <p>Text already sent to a model, a search provider, or TypeSafe is kept by that service under its own policy. We cannot delete it for you.</p>
 
   <h2>Changes to this policy</h2>
   <p>If our practices change, we will update this page and the date at the top. The address of this page stays the same.</p>
@@ -71,7 +75,7 @@
 
   <div class="lang" lang="zh-CN">
     <h1>FactRaven 隐私政策</h1>
-    <p class="meta">最近更新：2026-09-19</p>
+    <p class="meta">最近更新：2026-09-28</p>
 
     <h2>我们是谁</h2>
     <p>FactRaven（事实乌鸦）是 EggBrain Studio 的浏览器扩展。它把你指定的网页里的情绪化表述剥掉，给出中立摘要。</p>
@@ -82,6 +86,7 @@
     <ul>
       <li>模型 API Key、接口地址、模型名、服务商、思考模式、主题、语言。</li>
       <li>搜索 API Key，以及你选中的搜索服务商。</li>
+      <li>TypeSafe Key（如果你保存了）。只用于下文所述的可选筛选。</li>
       <li>分析历史，最多 50 条：页面标题、网址、分数、中立摘要。</li>
       <li>如果你导入了自定义说明文字，也会保存在本机。</li>
     </ul>
@@ -106,16 +111,19 @@
     <h3>纳入外链</h3>
     <p>如果你选择纳入某条链接，FactRaven 会在后台打开该页、抽出正文、把这段文字发给分析所用的同一个模型地址，然后关掉那个标签。</p>
 
+    <h3>TypeSafe 筛选（可选）</h3>
+    <p>仅在取证时：如果你保存了 TypeSafe Key 并在设置里打开对应开关，FactRaven 会把该声称和一条搜索片段发到 <code>https://api.typesafe.ai/v1/systemone</code>，由 TypeSafe 筛掉与声称无关的片段。开关默认关闭，扩展也不自带 Key，你不配置就不会发送任何内容。筛选失败时，FactRaven 会回退到常规取证流程。快速扫描和深入分析不会调用 TypeSafe。</p>
+
     <h3>字体</h3>
     <p>打开侧栏时，字体会从 <code>fonts.googleapis.com</code> 和 <code>fonts.gstatic.com</code> 加载。Google 能看到你的 IP 和浏览器标识，看不到网页正文，也看不到 API Key。</p>
 
     <h2>不分享、不出售</h2>
     <p>我们不出售数据。我们收不到你的浏览记录。你没有对选区发起分析时，我们不会把选中文本送出去。支持链接只是新开一个 Ko-fi 标签；FactRaven 不会把分析内容或 Key 发给 Ko-fi。</p>
-    <p>你选中的模型服务商和搜索服务商，只会收到上面各节写明的内容，而且只因为你让扩展去调用它们。它们如何使用这些数据，以其各自的政策为准。</p>
+    <p>你选中的模型服务商、搜索服务商，以及（如果你开启了筛选）TypeSafe，只会收到上面各节写明的内容，而且只因为你让扩展去调用它们。它们如何使用这些数据，以其各自的政策为准。</p>
 
     <h2>保留多久，怎么删除</h2>
     <p>本地数据会一直留到你清空历史、修改设置，或卸载扩展。卸载后，Chrome 会删除该扩展的本地存储。</p>
-    <p>已经发给模型或搜索服务商的文本，由对方按其政策保存。我们无法代你删除。</p>
+    <p>已经发给模型、搜索服务商或 TypeSafe 的文本，由对方按其政策保存。我们无法代你删除。</p>
 
     <h2>政策如何更新</h2>
     <p>如果实际做法改变，我们会更新本页，并改掉页首日期。本页地址保持不变。</p>
