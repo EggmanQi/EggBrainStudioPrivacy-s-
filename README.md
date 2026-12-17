@@ -1,6 +1,6 @@
 # EggBrain Studio privacy policies
 
-Public site for Chrome Web Store privacy-policy URLs. One folder per product. The site root is `docs/`, not the repository root.
+Public site for product privacy-policy URLs. One folder per product. The site root is `docs/`, not the repository root.
 
 ## Pages
 
@@ -14,6 +14,8 @@ After that, a product page is:
 `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/<slug>/`
 
 FactRaven: `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/factraven/`
+
+P's Paste: `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/pspaste/`
 
 ## Add a product
 
