@@ -17,6 +17,8 @@ FactRaven: `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/factraven/`
 
 P's Paste: `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/pspaste/`
 
+P's Paste Terms of Use: `https://eggmanqi.github.io/EggBrainStudioPrivacy-s-/pspaste/terms/`
+
 ## Add a product
 
 1. Add `docs/<slug>/index.html`.
